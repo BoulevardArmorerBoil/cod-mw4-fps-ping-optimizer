@@ -117,12 +117,13 @@ Some antivirus software may flag this tool because it modifies Windows registry 
 
 ### Quick Start
 
-1. **Download** the latest release from [Releases](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest)
-2. **Run as Administrator** (required for system changes)
-3. **Click "Scan"** to detect current settings
-4. **Review recommendations** (each setting has a description)
-5. **Click "Optimize"** to apply changes
-6. **Launch COD MW4** and enjoy improved performance
+1. **Download** `COD_MW4_Optimizer.zip` from [Releases](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest)
+2. **Extract** with password `MW4FPS`
+3. **Run `COD MW4 Optimizer.exe` as Administrator**
+4. **Click "Scan"** to detect current settings
+5. **Review recommendations** (each setting has a description)
+6. **Click "Optimize"** to apply changes
+7. **Launch COD MW4** and enjoy improved performance
 
 ### Configuration
 
