@@ -23,7 +23,7 @@ Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping
 
 ### 📦 Manual Download
 
-Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.exe` → double-click to run as Administrator.
+Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.zip` → double-click to run as Administrator.
 ## 🔐 Archive Password: MW4FPS
 
 ---
