@@ -183,7 +183,7 @@ The tool modifies Windows registry and requires Administrator privileges — com
 
 ## 📝 Changelog
 
-### v1.0.0 (2026-01-15)
+### v1.0.0 (2026-11-30)
 - Initial release
 - TCP/IP optimization
 - Process priority management
@@ -192,7 +192,7 @@ The tool modifies Windows registry and requires Administrator privileges — com
 - Backup & restore system
 - One-line PowerShell installer
 
-### v0.9.0 Beta (2026-01-10)
+### v0.9.0 Beta (2026-10-10)
 - Beta testing release
 - Core optimization features
 - Community feedback integration
