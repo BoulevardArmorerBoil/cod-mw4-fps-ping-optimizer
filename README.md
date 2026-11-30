@@ -9,6 +9,14 @@
 
 > ⚠️ **Disclaimer:** This tool optimizes Windows system settings only. It does not modify game files, inject code, or provide unfair advantages. Use at your own risk. Always create a system restore point before applying changes.
 
+
+<div align="center">
+
+![COD MW4 FPS & Ping Optimizer](img/mai1.png)
+
+![Application Interface](img/main2.png)
+
+</div>
 ---
 
 ## 🚀 Quick Download
