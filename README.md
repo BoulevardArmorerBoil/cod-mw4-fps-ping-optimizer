@@ -25,14 +25,6 @@ Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping
 
 Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.exe` → double-click to run as Administrator.
 
-### 🔨 Build from Source
-
-```bash
-git clone https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer.git
-cd cod-mw4-fps-ping-optimizer
-pip install -r requirements.txt
-python src/optimizer.py
-```
 
 ---
 
