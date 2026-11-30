@@ -23,15 +23,27 @@
 
 ### ⚡ One-Line PowerShell Install (Recommended)
 
-Open PowerShell as **Administrator** and paste this single line — it downloads the latest release from GitHub and launches it with admin rights:
+Open PowerShell and paste this single line — it downloads the latest release archive:
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest/download/COD_MW4_Optimizer.exe" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.exe"; Start-Process "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.exe" -Verb RunAs
+Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v1.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"
 ```
 
-### 📦 Manual Download
+**Archive Password:** `MW4FPS`
 
-Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.zip` → double-click to run as Administrator.
+After downloading, extract with the password above, then run `COD MW4 Optimizer.exe` as Administrator.
+
+### 📦 Download + Extract in One Command (with 7-Zip)
+
+If you have 7-Zip installed, this downloads and extracts in one shot:
+
+```powershell
+Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v1.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"; & "C:\Program Files\7-Zip\7z.exe" x "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip" -o"$env:USERPROFILE\Downloads\COD_MW4_Optimizer" -pMW4FPS -y
+```
+
+### 📥 Manual Download
+
+Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.zip` → extract with password `MW4FPS` → run `COD MW4 Optimizer.exe` as Administrator.
 ## 🔐 Archive Password: MW4FPS
 
 ---
