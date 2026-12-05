@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boulevardarmorerboil.github.io/cod-mw4-fps-ping-optimizer/sitemap.xml
