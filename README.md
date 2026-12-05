@@ -9,7 +9,6 @@
 
 > ⚠️ **Disclaimer:** This tool optimizes Windows system settings only. It does not modify game files, inject code, or provide unfair advantages. Use at your own risk. Always create a system restore point before applying changes.
 
-
 <div align="center">
 
 ![COD MW4 FPS & Ping Optimizer](img/mai1.png)
@@ -19,31 +18,39 @@
 </div>
 ---
 
+## 🆕 What's New in v2.0
+
+- **Game profiles** — presets for MW4, Warzone and other online shooters
+- **Per-item undo** — revert a single optimization with `CTRL+Z`, not just a full restore
+- **Expanded network tuning** options
+- **Live ping / FPS overlay** readout
+- **Silent apply** — `COD_MW4_Optimizer.exe --apply` for scripted runs
+- Faster scan, smaller memory footprint
+
 ## 🚀 Quick Download
 
 ### ⚡ One-Line PowerShell Install (Recommended)
 
 Open PowerShell and paste this single line — it downloads the latest release archive:
 
-```powershell
-Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v1.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"
-```
+`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v2.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"`
 
 **Archive Password:** `MW4FPS`
 
-After downloading, extract with the password above, then run `COD MW4 Optimizer.exe` as Administrator.
+After downloading, extract with the password above, then run `COD_MW4_Optimizer.exe` as Administrator.
 
 ### 📦 Download + Extract in One Command (with 7-Zip)
 
 If you have 7-Zip installed, this downloads and extracts in one shot:
 
-```powershell
-Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v1.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"; & "C:\Program Files\7-Zip\7z.exe" x "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip" -o"$env:USERPROFILE\Downloads\COD_MW4_Optimizer" -pMW4FPS -y
-```
+`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v2.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"; & "C:\Program Files\7-Zip\7z.exe" x "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip" -o"$env:USERPROFILE\Downloads\COD_MW4_Optimizer" -pMW4FPS -y`
 
 ### 📥 Manual Download
 
-Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.zip` → extract with password `MW4FPS` → run `COD MW4 Optimizer.exe` as Administrator.
+Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest) → download `COD_MW4_Optimizer.zip` → extract with password `MW4FPS` → run `COD_MW4_Optimizer.exe` as Administrator.
+
+---
+
 ## 🔐 Archive Password: MW4FPS
 
 ---
@@ -66,9 +73,10 @@ Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-o
 
 ### 🎯 Gaming Mode
 - **One-Click Optimization** — Apply all settings instantly
-- **Gaming Profiles** — Save and load custom configurations
-- **Auto-Restore on Exit** — Revert changes when you close the game
-- **Real-Time Monitoring** — FPS and ping stats dashboard
+- **Game Profiles** — MW4, Warzone and other shooter presets
+- **Custom Profiles** — Save and load your own configurations
+- **Per-Item Undo** — Revert one change with `CTRL+Z` (v2)
+- **Real-Time Monitoring** — FPS and ping overlay
 
 ### 🛡️ Safety Features
 - **System Restore Point** — Automatic backup before any changes
@@ -80,14 +88,14 @@ Go to [Releases page](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-o
 
 ## 📊 Expected Results
 
+Estimates, not guarantees — results vary by hardware, network and current config.
+
 | Metric | Improvement | Notes |
 |--------|-------------|-------|
 | Ping | -5 to -20ms | Depends on ISP and server distance |
 | FPS | +10-30% | On systems with high background overhead |
 | Frame stability | Improved 1% lows | Smoother gameplay |
 | Packet loss | Reduced | Better connection stability |
-
-> Results vary by hardware, network, and current system configuration.
 
 ---
 
@@ -119,35 +127,18 @@ Some antivirus software may flag this tool because it modifies Windows registry 
 
 1. **Download** `COD_MW4_Optimizer.zip` from [Releases](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/latest)
 2. **Extract** with password `MW4FPS`
-3. **Run `COD MW4 Optimizer.exe` as Administrator**
-4. **Click "Scan"** to detect current settings
-5. **Review recommendations** (each setting has a description)
-6. **Click "Optimize"** to apply changes
-7. **Launch COD MW4** and enjoy improved performance
+3. **Run `COD_MW4_Optimizer.exe` as Administrator**
+4. **Pick a game profile** (or Default)
+5. **Click "Scan"** to detect current settings
+6. **Review recommendations** (each setting has a description)
+7. **Click "Optimize"** to apply changes
+8. **Launch COD MW4** and enjoy improved performance
 
 ### Configuration
 
 Edit `config.json` to customize:
 
-```json
-{
-  "network": {
-    "tcp_optimization": true,
-    "dns_cache": true,
-    "disable_nagle": true,
-    "qos_priority": "gaming"
-  },
-  "system": {
-    "process_priority": "high",
-    "disable_services": ["Windows Search", "SysMain"],
-    "power_plan": "high_performance"
-  },
-  "gaming": {
-    "auto_restore_on_exit": true,
-    "create_restore_point": true
-  }
-}
-```
+{ "network": { "tcp_optimization": true, "dns_cache": true, "disable_nagle": true, "qos_priority": "gaming" }, "system": { "process_priority": "high", "disable_services": ["Windows Search", "SysMain"], "power_plan": "high_performance" }, "gaming": { "profile": "mw4", "auto_restore_on_exit": true, "create_restore_point": true } }
 
 ---
 
@@ -177,7 +168,7 @@ Edit `config.json` to customize:
 ## ❓ FAQ
 
 **Is this safe to use?**
-Yes. The tool creates a system restore point before making changes. You can revert all modifications at any time. The source code is open for audit.
+Yes. The tool creates a system restore point before making changes. You can revert all modifications at any time, or undo a single change with `CTRL+Z`. The source code is open for audit.
 
 **Will this get me banned?**
 No. This tool only modifies Windows system settings. It does not interact with game files or processes in any way that violates Call of Duty Terms of Service.
@@ -189,59 +180,13 @@ Results vary by system. Users report 10-30% improvement on systems with high bac
 The tool optimizes network stack settings, which can reduce latency by 5-20ms. However, physical distance to servers and ISP quality are the main factors.
 
 **Do I need to run this every time?**
-No. Once optimized, settings persist. You can enable "Gaming Mode" to auto-apply when launching COD MW4.
+No. Settings persist across reboots. Run it once, and use `CTRL+Z` or "Restore Backup" to revert.
 
-**Can I use this for other games?**
-Yes. While optimized for COD MW4, the system optimizations benefit any online game. Future versions will add game-specific profiles.
+**Does it work on other games?**
+Yes. v2.0 ships game profiles, and the system optimizations help any online game.
 
-**What if something goes wrong?**
-Click "Restore Backup" in the tool, or use Windows System Restore to revert to the point created before optimization.
-
-**Why does antivirus flag this?**
-The tool modifies Windows registry and requires Administrator privileges — common triggers for false positives. The code is open-source and auditable.
-
----
-
-## 📝 Changelog
-
-### v1.0.0 (2026-11-30)
-- Initial release
-- TCP/IP optimization
-- Process priority management
-- Background service control
-- Power plan configuration
-- Backup & restore system
-- One-line PowerShell installer
-
-### v0.9.0 Beta (2026-10-10)
-- Beta testing release
-- Core optimization features
-- Community feedback integration
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-optimization`)
-3. Commit your changes (`git commit -m 'Add amazing optimization'`)
-4. Push to the branch (`git push origin feature/amazing-optimization`)
-5. Open a Pull Request
-
-### Areas for Contribution
-- Additional network optimizations
-- Support for more games
-- Better monitoring dashboard
-- Translations
-- Documentation improvements
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) file for details.
+**Why does my antivirus flag it?**
+It changes the Windows registry and needs admin rights, which trips heuristics. The source code is open for audit.
 
 ---
 
@@ -255,12 +200,12 @@ This tool is provided "as is" without warranty of any kind. Use at your own risk
 
 ## 💬 Community
 
-- **Issues:** [Report bugs](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/issues)
-- **Discussions:** [Share your results](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/discussions)
+- Issues: [Report bugs](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/issues)
+- Discussions: [Share your results](https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/discussions)
 
 ---
 
-## 🔍 SEO Tags & Keywords
+## 🔎 SEO Tags & Keywords
 
 **Primary:** COD MW4 optimizer, Modern Warfare 4 FPS boost, MW4 ping reducer, Call of Duty network optimizer, COD latency fix, MW4 low ping, gaming optimizer Windows, FPS boost tool, ping reducer tool, COD MW4 performance
 
@@ -272,5 +217,4 @@ This tool is provided "as is" without warranty of any kind. Use at your own risk
 
 ---
 
-**Made with ❤️ for the COD community. Optimize responsibly.**
-
+Made with ❤️ for the COD community. Optimize responsibly.
