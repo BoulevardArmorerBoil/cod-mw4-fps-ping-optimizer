@@ -18,14 +18,20 @@
 </div>
 ---
 
-## 🆕 What's New in v2.0
+## 🆕 What's New in v3.0
 
-- **Game profiles** — presets for MW4, Warzone and other online shooters
-- **Per-item undo** — revert a single optimization with `CTRL+Z`, not just a full restore
-- **Expanded network tuning** options
-- **Live ping / FPS overlay** readout
-- **Silent apply** — `COD_MW4_Optimizer.exe --apply` for scripted runs
-- Faster scan, smaller memory footprint
+- **New tuning engine** – ordered stages with dependency checks, conflicting tweaks no longer fight each other
+- **Snapshot v2** – full diff log with timestamps and revert path, one-click "Revert everything"
+- **Game-aware profiles** – MW4, Warzone, and a generic low-latency profile
+- **Hybrid CPU support** – P-core / E-core affinity and core parking presets
+- **GPU scheduler & pre-rendered frames** presets, fullscreen optimizations per-executable
+- **DNS benchmark + picker** with 8 resolvers ranked by median latency
+- **Ping baseline** measured before/after and shown side by side
+- **Redesigned UI** – dark theme, collapsible sections, risk badge on every tweak
+- **Portable mode** and profile export/import (.mw4p)
+- **CLI overhaul** – `--profile`, `--dry-run`, `--json`, `--report`
+- Fixed crash on Windows 11 24H2, restore failing on non-English locales, overlay leak after exit, elevation loop on declined UAC
+- Config schema migrated automatically from v2.x
 
 ## 🚀 Quick Download
 
@@ -33,7 +39,7 @@
 
 Open PowerShell and paste this single line — it downloads the latest release archive:
 
-`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v2.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"`
+`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v3.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"`
 
 **Archive Password:** `MW4FPS`
 
@@ -43,7 +49,7 @@ After downloading, extract with the password above, then run `COD_MW4_Optimizer.
 
 If you have 7-Zip installed, this downloads and extracts in one shot:
 
-`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v2.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"; & "C:\Program Files\7-Zip\7z.exe" x "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip" -o"$env:USERPROFILE\Downloads\COD_MW4_Optimizer" -pMW4FPS -y`
+`Invoke-WebRequest -Uri "https://github.com/BoulevardArmorerBoil/cod-mw4-fps-ping-optimizer/releases/download/v3.0.0/COD_MW4_Optimizer.zip" -OutFile "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip"; & "C:\Program Files\7-Zip\7z.exe" x "$env:USERPROFILE\Downloads\COD_MW4_Optimizer.zip" -o"$env:USERPROFILE\Downloads\COD_MW4_Optimizer" -pMW4FPS -y`
 
 ### 📥 Manual Download
 
